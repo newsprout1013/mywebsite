@@ -121,3 +121,12 @@
 **已確認：**
 - ✅ 部署方式：GitHub Pages，push main 即上線
 - ✅ 線上網址：https://newsprout1013.github.io/mywebsite/dabeizhan_practice.html
+
+## 2026-12-14
+
+### parking/ — 社區停車位抽籤查詢（純靜態）
+
+**已完成：**
+- ✅ 新增 `parking/`：輸入戶號查中籤／後補，另有公佈欄 6 張照片（已擺正、提亮）可放大；手機優先、長輩友善
+- ✅ 資料全在 `parking/data.js`（公開）；頁面有 noindex
+- ✅ 來源專案：27-CLAUDE 的 `100_Todo/projects/parking-lottery/`（完整版含交換布告欄，尚未部署）；更新資料時重跑 `tools/build-static.py` 再覆蓋 `parking/`

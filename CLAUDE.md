@@ -20,6 +20,7 @@
 | `health.html` | 天心中醫 健康手冊 | — |
 | `Tools.html` | 帳務資料整理小工具 | — |
 | `tzuchi-bnt-vaccine.html` | 慈濟 BNT 疫苗採購案：正反解讀與治理啟示 | — |
+| `parking/` | 社區停車位抽籤查詢（戶號查結果＋公佈欄照片；多檔靜態站，網址 `.../mywebsite/parking/`；資料來自 27-CLAUDE 的 `parking-lottery` 專案，由 `tools/build-static.py` 產生，勿手改） | `parking/data.js`、`parking/img/` |
 
 ---
 
